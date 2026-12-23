@@ -1,4 +1,4 @@
-<img width="100%" alt="Joseph Antony — Aspiring Cloud & DevOps Engineer" src="https://capsule-render.vercel.app/api?type=waving&color=0:080d14,100:0f766e&height=220&section=header&text=Joseph%20Antony&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Aspiring%20Cloud%20%26%20DevOps%20Engineer&descAlignY=58&descSize=18"/>
+<img width="100%" alt="Joseph Antony — Aspiring Cloud & DevOps Engineer" src="./assets/banner.svg"/>
 
 <h1 align="center">Hi, I'm Joseph Antony 👋</h1>
 <p align="center"><img alt="Cloud and DevOps" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&color=14B8A6&center=true&vCenter=true&width=550&lines=AWS+Cloud+Infrastructure;Jenkins+CI%2FCD+Automation;Docker+%26+Kubernetes;Monitoring+%26+Observability"/></p>
@@ -85,4 +85,3 @@ Developed and deployed an e-commerce application using AWS Elastic Beanstalk, No
 - Improving Bash scripting and monitoring skills
 - Seeking entry-level Cloud and DevOps roles
 
-<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:080d14,100:0f766e&height=100&section=footer"/>
